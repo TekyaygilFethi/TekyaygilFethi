@@ -1,109 +1,69 @@
-- 👨‍💼 I'm co-founder of <a href="https://finswipe.io/">FinSwipe</a>
-- 👨🏽‍💻 I’m currently working as a Backend Developer (.NET Core) at AtlasTek
-- 🌱 I’m currently developing Data Science, Solidity and Web3 projects
-- 🧑‍🏫 Currently giving courses about Big Data Hadoop, Cloudera, Spark, Hive, HBase, Python, Machine Learning, Deep Learning and Data Science
-- 🤔 My interest lies in Back-End Web Development, Data Science, Machine Learning, Deep Learning, Big Data, Blockchain and Solidity
-- 💬 Ask me about anything from [contact@fethitekyaygil.com](mailto:contact@fethitekyaygil.com), I love to answer!
-- 🌐 You can see my personal website through [here](https://www.fethitekyaygil.com)
+<h1 align="center">Hi, I'm Fethi Tekyaygil 👋</h1>
 
-
-<p style="display: inline-block;" align="center">
-  <kbd>
-    <kbd>Programming Languages</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" /> 
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-plain.svg" /> 
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain.svg" /> 
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-plain.svg" /> 
-  </kbd>
-  <kbd>
-    <kbd>Back-end</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original-wordmark.svg" />
-  </kbd>
- <kbd>
-  <kbd>Blockchain</kbd>
-   <br>
-  <br>
-  <img width="20px" src="https://upload.wikimedia.org/wikipedia/commons/9/98/Solidity_logo.svg" />
- </kbd>
-  <kbd>
-    <kbd>Front-end</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-plain.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-plain.svg" />
-  </kbd>
-  <kbd>
-    <kbd>Database</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-plain.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-plain.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-plain.svg" />
-  </kbd>
-  <br>
-  <br>
-  <kbd>
-    <kbd>Data Science & AI</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
-  </kbd>
-   <kbd>
-    <kbd>Big Data</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://user-images.githubusercontent.com/28951869/194784132-cd39abda-9ed7-4081-b1fc-eaf3e6082b58.png" />
-    <img width="30px" src="https://user-images.githubusercontent.com/28951869/194784245-e80e671b-10aa-49cc-9508-e8222a0b2137.svg" />
-    <img width="30px" src="https://user-images.githubusercontent.com/28951869/194784260-49c68ae3-d575-4f5b-b944-3f41c18e6815.png" />
-    <img width="30px" src="https://user-images.githubusercontent.com/28951869/194784309-e85783d0-4216-43e5-bf20-41f7fff7cfba.png" />
-
-  </kbd>
- 
-  <kbd>
-    <kbd>System, Networking & Deployment</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/heroku/heroku-plain.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-plain.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-plain.svg" />
-  </kbd>
-  <kbd>
-    <kbd>Terminal Scripts</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" />
-  </kbd>
-  <kbd>
-    <kbd>Tools</kbd>
-    <br>
-    <br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" />
-    <img width="30px" src="https://repository-images.githubusercontent.com/59065830/b62be480-45d2-11ea-9989-803db0f9c44d" />
-  </kbd>
-</p>
-
-<h2 align="center">My Github Stats</h2>
 <p align="center">
-<br>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=TekyaygilFethi&count_private=true&show_icons=trueline_height=21&theme=github_dark">
+  <strong>Backend Developer · FinSwipe Co-founder · AI Instructor</strong>
 </p>
 
-![snake gif](https://github.com/TekyaygilFethi/TekyaygilFethi/blob/output/github-contribution-grid-snake.svg)
+<p align="center">
+  Building .NET applications, reusable developer tools, and practical AI solutions.
+</p>
 
+<p align="center">
+  <a href="https://www.fethitekyaygil.com">Website</a> ·
+  <a href="mailto:contact@fethitekyaygil.com">Email</a> ·
+  <a href="https://github.com/TekyaygilFethi?tab=repositories">Projects</a>
+</p>
 
-<!--
-[![Spotify](https://novatorem-tekyaygilfethi.vercel.app/api/spotify)](https://open.spotify.com/user/216fni5y42n2fs6kxbcqe6csq)
--->
+---
+
+## About me
+
+I'm a software developer based in Istanbul, working professionally since **2018**. I've delivered **30+ .NET Core projects**, from database and application architecture through development and deployment.
+
+- **Co-founder & Backend Developer at [FinSwipe](https://finswipe.io/)**, working on financial software, consulting, and technical training.
+- **Backend Developer at AtlasTek**, developing backend services and management tools for a bottle deposit system.
+- Creator of **[REN.Kit](https://github.com/TekyaygilFethi/Ren.Kit)**, a modular .NET library suite for caching and data access.
+- Instructor in **Python, AI, machine learning, and backend development**, with experience teaching at companies and student communities.
+
+I enjoy turning recurring engineering problems into reusable tools and sharing what I learn along the way.
+
+## Featured projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| **[Yolla](https://github.com/TekyaygilFethi/Yolla)** | A lightweight, self-hosted file transfer tool with browser-based uploads, resumable transfers, and downloads to and from storage you control. | C#, .NET 10, JavaScript, Docker |
+| **[REN.Kit.CacheKit](https://github.com/TekyaygilFethi/Ren.Kit#packages)** | Provides a unified interface for in-memory and Redis caching, with dependency injection support. | C#, .NET, Redis |
+| **[REN.Kit.DataKit](https://github.com/TekyaygilFethi/Ren.Kit#packages)** | Simplifies data access with extensible Repository and Unit of Work patterns built on EF Core. | C#, .NET, EF Core |
+| **[FileService](https://github.com/TekyaygilFethi/FileService)** | Supports file uploads and downloads across Azure Blob Storage and Amazon S3. | C#, .NET, Azure, AWS |
+| **[Fund Me With Your Face](https://github.com/TekyaygilFethi/FundMeWithYourFace)** | Explores face recognition as part of a blockchain funding application. | Python, OpenCV, Solidity, Brownie |
+
+## Tech stack
+
+| Area | Technologies |
+| --- | --- |
+| **Backend** | C#, .NET / ASP.NET Core, Entity Framework Core, Dapper, SignalR |
+| **Data & messaging** | SQL Server, PostgreSQL, MySQL, SQLite, MongoDB, Redis, Elasticsearch, RabbitMQ |
+| **Python & AI** | Python, TensorFlow, scikit-learn, NumPy, pandas, Streamlit, FastAPI |
+| **Delivery & testing** | Docker, Azure, IIS, Git, xUnit |
+| **Also worked with** | JavaScript, jQuery, Angular, Solidity, OpenCV |
+
+## Experience highlights
+
+- **Application modernization:** Migrated a .NET Framework application to .NET 6 and integrated video conferencing at UserVision.
+- **Cloud & deployment:** Built an Azure speech-to-text pipeline and deployed and maintained .NET applications on Windows Server with IIS.
+- **Technical leadership:** Led a five-person AI team at Global AI Hub, producing courses, workshops, and events in English and Turkish.
+- **Engineering & education:** Combined product development with internal Python, AI, and data science training at Çiçeksepeti and DeFacto.
+
+<details>
+<summary><strong>Education & certification</strong></summary>
+
+- **B.Sc. in Computer Engineering** — Altınbaş University, 2014–2018
+- **Google TensorFlow Developer Certificate** — earned June 2021
+
+</details>
+
+## Let's connect
+
+Interested in .NET development, developer tooling, AI education, or a collaboration?
+
+Reach me at **[contact@fethitekyaygil.com](mailto:contact@fethitekyaygil.com)** or visit **[fethitekyaygil.com](https://www.fethitekyaygil.com)**.
